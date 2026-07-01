@@ -1,0 +1,2016 @@
+canonical_identifier: bkk:krp/KR6v0573/TX/v1
+canonical_location: https://kanripo.org/bkk/KR6v0573/TX/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太虛大師全書．第十六編　書評
+  identifiers:
+    krp: KR6v0573
+    cbeta: TX25n0016
+    cbeta_old_id: TX25n0016
+    authorityid: CA0008619
+    json_key: TX0016
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX25/TX25n0016.xml
+    old_id: TX25n0016
+  edition:
+    short: TX
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0573_001-TX.yaml, hash: 'sha256:894ac3f98e79347e168802364365a4188c86019604d0b49779642c5b97bf478b'}
+  - {seq: 2, filename: KR6v0573_002-TX.yaml, hash: 'sha256:a3be544ef48ede7a0ed162d93209a612de99c43d6035ab4e93aa8dadc7baf0ee'}
+  - {seq: 3, filename: KR6v0573_003-TX.yaml, hash: 'sha256:135cb1c1371cc6fcfba4627d0a6b38bc8a5e7e029a3ddf27c92dc21fe7e7bd0d'}
+  - {seq: 4, filename: KR6v0573_004-TX.yaml, hash: 'sha256:1a29f6afffed6a42e1a2801a437aca6bed130c26ae6341ab71176b62e6d2e8b8'}
+  - {seq: 5, filename: KR6v0573_005-TX.yaml, hash: 'sha256:b2f57813afe8ade80ffbc654816e919f8dc30fa2009fee3db7e0f13d95bb4387'}
+  - {seq: 6, filename: KR6v0573_006-TX.yaml, hash: 'sha256:e03aa098e48fb0b913b21a85f138e0fe049899bcbeebab6af97cd827c8221939'}
+  - {seq: 7, filename: KR6v0573_007-TX.yaml, hash: 'sha256:0b89cc75d0f42f8ed187f874383f0b91a6cedbd840166a733216e2c3743fcf56'}
+  - {seq: 8, filename: KR6v0573_008-TX.yaml, hash: 'sha256:219b0140273b6c638c6edcd063d6c5f38ec77d542124b14b5920908cf2411213'}
+  - {seq: 9, filename: KR6v0573_009-TX.yaml, hash: 'sha256:0d959bad075b59037700feb4c16496d72d8e68499e2fd9c03f812fd05ba59b1c'}
+  - {seq: 10, filename: KR6v0573_010-TX.yaml, hash: 'sha256:13e594d5b4c26e0e23b81a4242f92f23fe58748097f1ae733f3a62d47d882bb9'}
+  - {seq: 11, filename: KR6v0573_011-TX.yaml, hash: 'sha256:e43643a4355755c043919cdf5e7c6a4038187890e9232072f1142db77d0c58e2'}
+  - {seq: 12, filename: KR6v0573_012-TX.yaml, hash: 'sha256:6e8e721983cf46bde626d6c772988e5ca6a67ab29c9a4d6e423b485d0830dcc2'}
+  - {seq: 13, filename: KR6v0573_013-TX.yaml, hash: 'sha256:db37aa0e7fa37f35d8ccc47b3b25e57f8955f747ea5418b4322b8b9950ad849c'}
+  - {seq: 14, filename: KR6v0573_014-TX.yaml, hash: 'sha256:54bbcbf33f7909b430a9addaf9a52825190910a13d4e06514d0287325751ce25'}
+  - {seq: 15, filename: KR6v0573_015-TX.yaml, hash: 'sha256:31a251b923de24c0b36c092e16e67c4da968a8f29e5269631268a24bb94aec7c'}
+  - {seq: 16, filename: KR6v0573_016-TX.yaml, hash: 'sha256:f47f80660d547ded0a3b2604bd28e9eb155478e40fa1fdb950463ba4512a4a11'}
+  - {seq: 17, filename: KR6v0573_017-TX.yaml, hash: 'sha256:b9d4c0946cf31e72d7f56fcd19a89de439ef3023a6bdc59b98e29964b35ed9bf'}
+  - {seq: 18, filename: KR6v0573_018-TX.yaml, hash: 'sha256:c88a7aece22b4b829341eedd31441d395ff70fa6d1bb4c57e114629bc33433d4'}
+  - {seq: 19, filename: KR6v0573_019-TX.yaml, hash: 'sha256:8cce0cd336c3cbdfd430c642f7d0776674fc2d31adca21471b047f68ecbdfda9'}
+  - {seq: 20, filename: KR6v0573_020-TX.yaml, hash: 'sha256:1e6bab45008ee3fccfd60d327bb0e7b3d634f8dbb556722c2b10d315ce816085'}
+  - {seq: 21, filename: KR6v0573_021-TX.yaml, hash: 'sha256:3c444d8d2debacd837c6014171235bf95f000062c1875adde206e741412a6859'}
+  - {seq: 22, filename: KR6v0573_022-TX.yaml, hash: 'sha256:e9f296b4cae01efe04138bc1ba832f08d80edf6fcfe27d9f95bed6af75eb9ff8'}
+  - {seq: 23, filename: KR6v0573_023-TX.yaml, hash: 'sha256:7ae868b3b2cc21b7f7d371e2adb64bf10aeeb2a8fee9576f904b522cd7711f65'}
+  - {seq: 24, filename: KR6v0573_024-TX.yaml, hash: 'sha256:cdeb7c0be2a7baff4fac078e37d6baeaa346ca5c4b3a9bea0e31b4b5cd753318'}
+  - {seq: 25, filename: KR6v0573_025-TX.yaml, hash: 'sha256:a654c1e10763a7d133b2dafb4b368a0e84cd6511f2e96f018f61352178c732c3'}
+  - {seq: 26, filename: KR6v0573_026-TX.yaml, hash: 'sha256:405d50c9ac82bdc53fbdd94582c7111a2c5e4d99b5432f9fdc73c93a7b4f5d55'}
+  - {seq: 27, filename: KR6v0573_027-TX.yaml, hash: 'sha256:32d31ac3340605fadb11fa6e6a8fc2448590c6fa428c1f92551ceb6ee9aa8fdd'}
+  - {seq: 28, filename: KR6v0573_028-TX.yaml, hash: 'sha256:031748b1cd6db18a8022c47d1f8e7f907ee9d6b007564a385037845306dff054'}
+  - {seq: 29, filename: KR6v0573_029-TX.yaml, hash: 'sha256:ac54c620d35bdcd0ce7baeed846f3293a7f8912f9f748f690db0231ba1813795'}
+  - {seq: 30, filename: KR6v0573_030-TX.yaml, hash: 'sha256:63fbdaa9015db5ad49c9cfc1be89d0aa7f80db240b6e210f9dd5516856ef3628'}
+  - {seq: 31, filename: KR6v0573_031-TX.yaml, hash: 'sha256:9cb100fde51ee80a733e3eeef2ea17c36f21e492c2e948830c0811b48d1cdde5'}
+  - {seq: 32, filename: KR6v0573_032-TX.yaml, hash: 'sha256:b2715d5808bfb338aed7964664e76f2ef257029ba5ee844a8ace5997af2d0001'}
+  - {seq: 33, filename: KR6v0573_033-TX.yaml, hash: 'sha256:5e756ce532fc8da6a894153a37783efee938e6c74901bcc62fbe0e52833e5e17'}
+  - {seq: 34, filename: KR6v0573_034-TX.yaml, hash: 'sha256:f15c33069d281ec4aab6a34277cbe8616cd094e82887bbe835898c7d3371246c'}
+  - {seq: 35, filename: KR6v0573_035-TX.yaml, hash: 'sha256:1d5698dea3310ec3ec85820d67df202054a28fb6d0eb85b099276a3da9570497'}
+  - {seq: 36, filename: KR6v0573_036-TX.yaml, hash: 'sha256:5199b68a21dd6fd7c8f55bdbadb6d76e8f2b4b5f69585a0cf95b2907f7c7371a'}
+  - {seq: 37, filename: KR6v0573_037-TX.yaml, hash: 'sha256:9ac65bb722d28decabeb26a1933470c799018586d26a545f451295d68893a7f6'}
+  - {seq: 38, filename: KR6v0573_038-TX.yaml, hash: 'sha256:5eb095cac5cfa18f41bc18647276111204f9a6f48c9a2881ac993e5e1bca020a'}
+  - {seq: 39, filename: KR6v0573_039-TX.yaml, hash: 'sha256:fbbb5d6ab328a9828e8e7d9a9fa780f540d1037c30a9605d4dd799032c7b7554'}
+  - {seq: 40, filename: KR6v0573_040-TX.yaml, hash: 'sha256:5a3060b2e8a727097fd9bdd681ab63b8bfef413312e3f8d4c4add7021af96dad'}
+  - {seq: 41, filename: KR6v0573_041-TX.yaml, hash: 'sha256:3c9194a19c9b07673426e0f6603fc51f7b0fe4ca49c5e26ee0291d343ff07d4d'}
+  - {seq: 42, filename: KR6v0573_042-TX.yaml, hash: 'sha256:f6ec78127075cd396eae9eb6d7c579b961afe6d8021bd7f86e240954466d0a3f'}
+  - {seq: 43, filename: KR6v0573_043-TX.yaml, hash: 'sha256:2b95a41c38d16d07a455026ee83d7e8fe5152bf03ae0bda9bd6a9062255dda52'}
+  - {seq: 44, filename: KR6v0573_044-TX.yaml, hash: 'sha256:6663b7ee95742f65134f6784fcb022ce1292cb7989b907022dfc9553c2aa7c96'}
+  - {seq: 45, filename: KR6v0573_045-TX.yaml, hash: 'sha256:93c9340fbbd38b4d23c4087ca9b1d1f5844c9e96288d8a3d9103c513fd396323'}
+  - {seq: 46, filename: KR6v0573_046-TX.yaml, hash: 'sha256:df366af7a0420887e77957ad7a56e5af3dc51de4a18427e051519fbc98e2599f'}
+  - {seq: 47, filename: KR6v0573_047-TX.yaml, hash: 'sha256:46f533e42517035aa4f0249287fea67a1a8569cebdc3db4ac9ec0d0b8c4b470d'}
+  - {seq: 48, filename: KR6v0573_048-TX.yaml, hash: 'sha256:d32de1bd74f51d2db73c11f2ac87e03cd49d378c2ea21dc19446780d377dd600'}
+  - {seq: 49, filename: KR6v0573_049-TX.yaml, hash: 'sha256:3d10b04dac93c9c690978bff12a477e7287afa32dade9523c146aad75cd5a01c'}
+  - {seq: 50, filename: KR6v0573_050-TX.yaml, hash: 'sha256:72d01588c402f14e578bf3831bd87b742ac760aefea783ae905648a7df66eee4'}
+  - {seq: 51, filename: KR6v0573_051-TX.yaml, hash: 'sha256:6662e02f1082fe36d59d364764561242b684642c76a540509bc72bbad8752cd1'}
+  - {seq: 52, filename: KR6v0573_052-TX.yaml, hash: 'sha256:5c6278e09a35e192b7afeecf4e4bb09361871a5916f038e75ffe34afef64ebd3'}
+  - {seq: 53, filename: KR6v0573_053-TX.yaml, hash: 'sha256:4ef5678f5ae5f05e13c1602246e1a63e65912550dcaeacf138ffd354a5ba4873'}
+  - {seq: 54, filename: KR6v0573_054-TX.yaml, hash: 'sha256:1ea814e89efeb63f5c9a6b3dbd1ecbdf02f2ea937799895c1d59f2e58deab38e'}
+  - {seq: 55, filename: KR6v0573_055-TX.yaml, hash: 'sha256:8ee870667c4b5816b3188cb64c2dd186eb5f9fde0fbb00ee877406ce3945ac95'}
+  - {seq: 56, filename: KR6v0573_056-TX.yaml, hash: 'sha256:3646b212129817daa34433f7b00a9cd58d8f9c658753bd10a304104517be13f5'}
+  - {seq: 57, filename: KR6v0573_057-TX.yaml, hash: 'sha256:40d5350a91b8da56d989e6759a1055c558a832ea1baad2e5eac880ad58046d1e'}
+  - {seq: 58, filename: KR6v0573_058-TX.yaml, hash: 'sha256:de7cc27b9dc0066d5a8aaad99c32c50242a4435a6a6ba74cc11d21bfe457d755'}
+  - {seq: 59, filename: KR6v0573_059-TX.yaml, hash: 'sha256:d81b5bb4494f84854e39e9661b09f34fdfc5dfce1cf97278e218389fa183dc84'}
+  - {seq: 60, filename: KR6v0573_060-TX.yaml, hash: 'sha256:250d2e62b86bc55d2a19f3f07d670b1730ce127f934839bf5b1d92966e8510bf'}
+  - {seq: 61, filename: KR6v0573_061-TX.yaml, hash: 'sha256:1445e4c034dd6d15232cf472b98fed66efbd06eeeac00c8df6921d2b588c3ffd'}
+  - {seq: 62, filename: KR6v0573_062-TX.yaml, hash: 'sha256:f6329185bf282120d63791457618ccc0924ce8d2f55280da56bae4affe946593'}
+  - {seq: 63, filename: KR6v0573_063-TX.yaml, hash: 'sha256:3b5c1474380b57366c712fbd6d1a66361f87782e6f6544bbdb9603a843216ab1'}
+  - {seq: 64, filename: KR6v0573_064-TX.yaml, hash: 'sha256:31ef04e0a6bc847fcca6d338df6cff90c804c49b80da9b26ed1dc325c2799fa3'}
+  - {seq: 65, filename: KR6v0573_065-TX.yaml, hash: 'sha256:6eda691cda605489b6c06154b24108c7afbb82aaf7a98d92a39e12f05a9ee601'}
+  - {seq: 66, filename: KR6v0573_066-TX.yaml, hash: 'sha256:744ff46432b312e35acf417d67b5f44c2717117234a7f3e99225e003c2a23d81'}
+  - {seq: 67, filename: KR6v0573_067-TX.yaml, hash: 'sha256:cecad480b0c1449c094cc8e899847611a4ba1d576daba40dba3cd3ea12a05ee1'}
+  - {seq: 68, filename: KR6v0573_068-TX.yaml, hash: 'sha256:8cffa19f16d35629c1c693a2ddee167c30b80c556ef6ae5e2604aa59a38f97ba'}
+  - {seq: 69, filename: KR6v0573_069-TX.yaml, hash: 'sha256:524d53d0b37f585ba4352b278a805cf1c445b474d2658023fb07d09481b6dba6'}
+  - {seq: 70, filename: KR6v0573_070-TX.yaml, hash: 'sha256:29211917990c9516b4095e27a9a0c1af97ab383292729dc3abadcb61f8be6236'}
+  - {seq: 71, filename: KR6v0573_071-TX.yaml, hash: 'sha256:453e652bf975a3f25f75f663132f1bd2735eff2aa7a2b6770140da1c693e4d73'}
+  - {seq: 72, filename: KR6v0573_072-TX.yaml, hash: 'sha256:bad218e87d298f859e6ad9ab1feba79830994839133542c062934fa60fc98344'}
+  - {seq: 73, filename: KR6v0573_073-TX.yaml, hash: 'sha256:62edf4c2f2205fd409cc8526c7d245b2da1ac35b8e6e21e40d7d1132ea9007f9'}
+  - {seq: 74, filename: KR6v0573_074-TX.yaml, hash: 'sha256:8bb1e2383e2a1253098a3a87def7317b24ca3a406294f572ceacaf04e9838b92'}
+  - {seq: 75, filename: KR6v0573_075-TX.yaml, hash: 'sha256:c3f00aff49d07e1b66120c00236e810f609dad84138bc6690f7ba32ab885b506'}
+  - {seq: 76, filename: KR6v0573_076-TX.yaml, hash: 'sha256:c722c929e5d8501e8d09d8f6361dd72e94e083696fd705bb63209fef71611ad1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0573_001-TX.markers.yaml, hash: 'sha256:927ca7109348379c0e02eedd7d998e013afd90e5c5ea460c4868255215b6cfd2'}
+  - {seq: 2, role: markers, filename: assets/KR6v0573_002-TX.markers.yaml, hash: 'sha256:b9815b7776f9c99cd3fa363143cec48fe25f0133ff798baf1ef9e76034d72655'}
+  - {seq: 3, role: markers, filename: assets/KR6v0573_003-TX.markers.yaml, hash: 'sha256:384ebe035914ac71b2267c721c2b9991650c8ae58f1995a5dad5c9c6b61502ae'}
+  - {seq: 4, role: markers, filename: assets/KR6v0573_004-TX.markers.yaml, hash: 'sha256:f58d9f93c1ba5de000cd63a3f9dd706610d2ade7125b6b91925814539da0a277'}
+  - {seq: 5, role: markers, filename: assets/KR6v0573_005-TX.markers.yaml, hash: 'sha256:303f4c683f2b3b95e30f8662970851c5e2c5f7b176950a3c8a2c52feec88013b'}
+  - {seq: 6, role: markers, filename: assets/KR6v0573_006-TX.markers.yaml, hash: 'sha256:e413ba68d06480d7a60478882879511d991fb960dea9b73561bce89b7220ce8f'}
+  - {seq: 7, role: markers, filename: assets/KR6v0573_007-TX.markers.yaml, hash: 'sha256:f31b6977386644f3bb6d3efb4edab7fe20928d12c23c2395be3e249ef8722007'}
+  - {seq: 8, role: markers, filename: assets/KR6v0573_008-TX.markers.yaml, hash: 'sha256:9b84e0b6b873c6744e35416ccfe99d79059715d7c415ed5848834700d5a93722'}
+  - {seq: 9, role: markers, filename: assets/KR6v0573_009-TX.markers.yaml, hash: 'sha256:bc0d0b940d180e446aff6494d421233474658aca3d56456103b5482024f4fa72'}
+  - {seq: 10, role: markers, filename: assets/KR6v0573_010-TX.markers.yaml, hash: 'sha256:dc0b3592b487b3934097ad7f7f2fc0c101ed73e58eb85fbfd00bab993656a000'}
+  - {seq: 11, role: markers, filename: assets/KR6v0573_011-TX.markers.yaml, hash: 'sha256:05681250fc2820c7239223f2fb88d68a9d1da11098d70ce7066c970a126f148e'}
+  - {seq: 12, role: markers, filename: assets/KR6v0573_012-TX.markers.yaml, hash: 'sha256:d242a103ba5fc79d4244acfa2e62ead1cd2fb5962152b4f5d286ebbd77ad672c'}
+  - {seq: 13, role: markers, filename: assets/KR6v0573_013-TX.markers.yaml, hash: 'sha256:2fa6047d83211aaf290c7f8da4883dcc696c373c952e035579984f2a03e2cb36'}
+  - {seq: 14, role: markers, filename: assets/KR6v0573_014-TX.markers.yaml, hash: 'sha256:91a044088d4a6116630002612d9db29b31fe89d16e55454a72df6fc69d709a04'}
+  - {seq: 15, role: markers, filename: assets/KR6v0573_015-TX.markers.yaml, hash: 'sha256:eae4d02f37989224c02726398431515cd8454265997a2585a4bd085549ff664a'}
+  - {seq: 16, role: markers, filename: assets/KR6v0573_016-TX.markers.yaml, hash: 'sha256:831e2cfcba30409c43b6117f09dae76c62aad6d52c8a148f4af913e44efd9273'}
+  - {seq: 17, role: markers, filename: assets/KR6v0573_017-TX.markers.yaml, hash: 'sha256:e85dbaa5a307c14135e07d207721e9411f295dc69709adb7f936f0c4970ae3f0'}
+  - {seq: 18, role: markers, filename: assets/KR6v0573_018-TX.markers.yaml, hash: 'sha256:0907f7a950621af75f7f09321289870a320c0491674124ddc7be19a5213ebe5d'}
+  - {seq: 19, role: markers, filename: assets/KR6v0573_019-TX.markers.yaml, hash: 'sha256:1bd58beb31299aad463d8483ae3d402073769e27a61f8e2866f010dedcfb4fbc'}
+  - {seq: 20, role: markers, filename: assets/KR6v0573_020-TX.markers.yaml, hash: 'sha256:2068eb7d4918b61e5750d7c7a476b56c1fee0b42b6492e1c83f65b9d4ee90ff2'}
+  - {seq: 21, role: markers, filename: assets/KR6v0573_021-TX.markers.yaml, hash: 'sha256:b84ac99cc8ba277703d16b8c29dcc46089d1ff593ef337abb947a1580b412cc0'}
+  - {seq: 22, role: markers, filename: assets/KR6v0573_022-TX.markers.yaml, hash: 'sha256:93175e881d0097b56ac0c1b538df06e8817a00ce9cee629c75cfa09388fec1ce'}
+  - {seq: 23, role: markers, filename: assets/KR6v0573_023-TX.markers.yaml, hash: 'sha256:6239275289f5f56889dc83dd308bd8b9d54eb859a471b09ee10ed5d50f2b8293'}
+  - {seq: 24, role: markers, filename: assets/KR6v0573_024-TX.markers.yaml, hash: 'sha256:d8dcef650bfa1f3068ed757de6980eebb28580d15f2cf7a551006335d9ed9770'}
+  - {seq: 25, role: markers, filename: assets/KR6v0573_025-TX.markers.yaml, hash: 'sha256:da8dbb47a99934eda564b8f040dc719549724658689fda7543442046a1b07a6a'}
+  - {seq: 26, role: markers, filename: assets/KR6v0573_026-TX.markers.yaml, hash: 'sha256:351e27e7ffcc15018fba03f408fb016d1cb9945b25f2239cad0f5908906b5f44'}
+  - {seq: 27, role: markers, filename: assets/KR6v0573_027-TX.markers.yaml, hash: 'sha256:49a6398ea9776ea149ece5793f640753726a0429fe1e65e221049d5280ae5df0'}
+  - {seq: 28, role: markers, filename: assets/KR6v0573_028-TX.markers.yaml, hash: 'sha256:969431d0634358818266e936cd6d9f2541cae8c0ec9356f3bf6777416b968e66'}
+  - {seq: 29, role: markers, filename: assets/KR6v0573_029-TX.markers.yaml, hash: 'sha256:d76fdf10a93c68cb79c73ad2a6927df298eccaf14c49b038abcdb792662e8865'}
+  - {seq: 30, role: markers, filename: assets/KR6v0573_030-TX.markers.yaml, hash: 'sha256:f7aefe5e81e536690c2b78f91d4cf4b565029260edbd79686b22bdff9817e4dc'}
+  - {seq: 31, role: markers, filename: assets/KR6v0573_031-TX.markers.yaml, hash: 'sha256:b04d807c16dc9afe49ec19af18ad9f5888e0e77591d0f0aea28946948b8a4d66'}
+  - {seq: 32, role: markers, filename: assets/KR6v0573_032-TX.markers.yaml, hash: 'sha256:749d25e6caaeb39313768edca0f074133f5c5e8ac78c877c159797dc5bd90ed7'}
+  - {seq: 33, role: markers, filename: assets/KR6v0573_033-TX.markers.yaml, hash: 'sha256:c26c98d00095d882f3be35d9b70551bec169cecef187d03e20f5b4f45f484386'}
+  - {seq: 34, role: markers, filename: assets/KR6v0573_034-TX.markers.yaml, hash: 'sha256:125826c9a698d84b4cb124791cf97deed9a66a77292cff3d780e8211ac8335da'}
+  - {seq: 35, role: markers, filename: assets/KR6v0573_035-TX.markers.yaml, hash: 'sha256:3a2ff2bd6e056b9161c1dfeebaf424d7480f8e96c86aa8e5a846edd58d85245b'}
+  - {seq: 36, role: markers, filename: assets/KR6v0573_036-TX.markers.yaml, hash: 'sha256:24f21feee41433bc69bed7d0a07c930f3fa61254d4b6822f5956c90e2c384997'}
+  - {seq: 37, role: markers, filename: assets/KR6v0573_037-TX.markers.yaml, hash: 'sha256:83ee258be677efd72a874cfa8639fa4678f06189c01fa487e66aceb2d79ddceb'}
+  - {seq: 38, role: markers, filename: assets/KR6v0573_038-TX.markers.yaml, hash: 'sha256:e4fa81b8d5b710411fb54767107fa53b8202ffa47d4b98acbae5992cbf9e99f4'}
+  - {seq: 39, role: markers, filename: assets/KR6v0573_039-TX.markers.yaml, hash: 'sha256:3133782f1b4227713ca2d5ed6f048c3a6ef5c0ff29b50b0b69be29f3fca9f29b'}
+  - {seq: 40, role: markers, filename: assets/KR6v0573_040-TX.markers.yaml, hash: 'sha256:71ceaf96a3395c3a37ca55965f06fcdde475f4bc4ac9c0791a31aa1fb85da4a7'}
+  - {seq: 41, role: markers, filename: assets/KR6v0573_041-TX.markers.yaml, hash: 'sha256:5aceae3670afcee61409824d8c498ce1d86efa00ce1dced086f4d22111cdf4a3'}
+  - {seq: 42, role: markers, filename: assets/KR6v0573_042-TX.markers.yaml, hash: 'sha256:4ce65b3642610b85659c5ffb8e0f7cff01150fe84f21a3185bcad2510d65bca1'}
+  - {seq: 43, role: markers, filename: assets/KR6v0573_043-TX.markers.yaml, hash: 'sha256:f92b30900f4d1c79a90636396702c078e7b839dde017b7168f107e37b61ac431'}
+  - {seq: 44, role: markers, filename: assets/KR6v0573_044-TX.markers.yaml, hash: 'sha256:1894d05ba0f68ecae74d9063ae91991381259f50c68d2723b73c18938e876049'}
+  - {seq: 45, role: markers, filename: assets/KR6v0573_045-TX.markers.yaml, hash: 'sha256:aa36235de590a5b9c0f6ede0ff4d73892ab61a63fa1ccfb67444bcb9ff7de757'}
+  - {seq: 46, role: markers, filename: assets/KR6v0573_046-TX.markers.yaml, hash: 'sha256:63bf5436e03543c75bc68cfe713ce0d04fd3817c1395cf29602126e0b5b93deb'}
+  - {seq: 47, role: markers, filename: assets/KR6v0573_047-TX.markers.yaml, hash: 'sha256:24220dc49b04ae8c670850c43c6f4a38faa20b9a0e7be79d62129a0028ab94de'}
+  - {seq: 48, role: markers, filename: assets/KR6v0573_048-TX.markers.yaml, hash: 'sha256:08488502eb6768c2b7ee6e0856095bf8da6fac04e100597c9ada698f05734633'}
+  - {seq: 49, role: markers, filename: assets/KR6v0573_049-TX.markers.yaml, hash: 'sha256:d99530911a941e6a4acdfe647c3f5f686dca784787bdcf8d9d7c3458b0de84b4'}
+  - {seq: 50, role: markers, filename: assets/KR6v0573_050-TX.markers.yaml, hash: 'sha256:e32694e72a8ec92db81c714d9a643a1ce1dbbb8e70305cf2c684c215868a788b'}
+  - {seq: 51, role: markers, filename: assets/KR6v0573_051-TX.markers.yaml, hash: 'sha256:40dfc359e5b3aa7bca881b54e3968fc021e6f6591853d8fe5d4be49be49425e1'}
+  - {seq: 52, role: markers, filename: assets/KR6v0573_052-TX.markers.yaml, hash: 'sha256:22bcfe91c29f7e7478a78e8e4a603ac1c7341c65163fa9b022af6e1f1c5a8d69'}
+  - {seq: 53, role: markers, filename: assets/KR6v0573_053-TX.markers.yaml, hash: 'sha256:a93f7e50c2345019eaf0a24238bfcac8d1a2554401b03eedb73d3a8c692e42ce'}
+  - {seq: 54, role: markers, filename: assets/KR6v0573_054-TX.markers.yaml, hash: 'sha256:d79d16c8b331e3640c2fbeda259949e32977c5f8f08e4435ec224c05960fc48b'}
+  - {seq: 55, role: markers, filename: assets/KR6v0573_055-TX.markers.yaml, hash: 'sha256:db0cc870ae50ceb85f3887955f739446fbe8efb9b35a9eccbe66eb68036e41ea'}
+  - {seq: 56, role: markers, filename: assets/KR6v0573_056-TX.markers.yaml, hash: 'sha256:1bb3dbb61f432918d9fce2bca7995f8b13e35316f56b0bed507e8d74825c2868'}
+  - {seq: 57, role: markers, filename: assets/KR6v0573_057-TX.markers.yaml, hash: 'sha256:c0d3021f1f2829f52257a818dd3ebf133f82824575fee0079a95cb1928bc57c5'}
+  - {seq: 58, role: markers, filename: assets/KR6v0573_058-TX.markers.yaml, hash: 'sha256:27131272fd900471fbd7df50ef5d8cf6496995e92a48fb71e0b766423dc59ad5'}
+  - {seq: 59, role: markers, filename: assets/KR6v0573_059-TX.markers.yaml, hash: 'sha256:3c01c437c295ea847e3e78f03d76b29a38769fc847192a73c14f2ce736b46224'}
+  - {seq: 60, role: markers, filename: assets/KR6v0573_060-TX.markers.yaml, hash: 'sha256:4807d04bc83fc61450373bca7e0c1e6f80febb4e53d51583bc959e916b8f01d6'}
+  - {seq: 61, role: markers, filename: assets/KR6v0573_061-TX.markers.yaml, hash: 'sha256:b3bfc1dd3f839643860e69d8f030a1e096385189ef9ce013270eb32760a1527d'}
+  - {seq: 62, role: markers, filename: assets/KR6v0573_062-TX.markers.yaml, hash: 'sha256:0e84d92d5dc923bfd15ef814d08bc50a73a40c425fe93dd858d06f9f048afc54'}
+  - {seq: 63, role: markers, filename: assets/KR6v0573_063-TX.markers.yaml, hash: 'sha256:9d40412db059553e39d820469d9d8b3c8feaf89202319352ae52868ddf23e242'}
+  - {seq: 64, role: markers, filename: assets/KR6v0573_064-TX.markers.yaml, hash: 'sha256:58511bd74ee05ebc8478e8867e0e413e9413ac224bbb6e627d45c2b529f2bf2c'}
+  - {seq: 65, role: markers, filename: assets/KR6v0573_065-TX.markers.yaml, hash: 'sha256:c98876381361906771c2bbc431f066ed293f37f75156d3688476f1527e4676ba'}
+  - {seq: 66, role: markers, filename: assets/KR6v0573_066-TX.markers.yaml, hash: 'sha256:9b9e68ab375aada31822a26f95f2489326d878021ed458a16f940250f83477fe'}
+  - {seq: 67, role: markers, filename: assets/KR6v0573_067-TX.markers.yaml, hash: 'sha256:57db9ded9990716bd023caa19387dee9229995be9f10c1ec2f7254b10a90f553'}
+  - {seq: 68, role: markers, filename: assets/KR6v0573_068-TX.markers.yaml, hash: 'sha256:87124d6cfffe6a76b74f0964bf814c5bb89f25f634b144367f147ce8b2ed606d'}
+  - {seq: 69, role: markers, filename: assets/KR6v0573_069-TX.markers.yaml, hash: 'sha256:6a8bbb143f9cc46684d62f1ffd2a810edfe33981d19c16b3d7517cbb4d11d8f3'}
+  - {seq: 70, role: markers, filename: assets/KR6v0573_070-TX.markers.yaml, hash: 'sha256:a1dd61e4fbdc5ae27a06105bab9bf430ac125a16057f6a3baebc9d5b2e0e9e1f'}
+  - {seq: 71, role: markers, filename: assets/KR6v0573_071-TX.markers.yaml, hash: 'sha256:c2feaa29ab38a40b81bdd6bafc71d5cbeb980709aeb73e6f79ab551b488838b1'}
+  - {seq: 72, role: markers, filename: assets/KR6v0573_072-TX.markers.yaml, hash: 'sha256:b2616aa10bfe21ff1716c95c012665eb2ff3e9d0126f79281d4f4fac99ebf318'}
+  - {seq: 73, role: markers, filename: assets/KR6v0573_073-TX.markers.yaml, hash: 'sha256:6759419265923729b43c23850046e97bdfe66e73c02c71f785c3c18e3efd5633'}
+  - {seq: 74, role: markers, filename: assets/KR6v0573_074-TX.markers.yaml, hash: 'sha256:03641b6e7b8a57164540e9003e9c04cc90a5311061cc7c914d0ee60962200d85'}
+  - {seq: 75, role: markers, filename: assets/KR6v0573_075-TX.markers.yaml, hash: 'sha256:466015bc527042409526c57985ba3778e0892eae6ff18c028419d56fd374098e'}
+  - {seq: 76, role: markers, filename: assets/KR6v0573_076-TX.markers.yaml, hash: 'sha256:0665e0f5cf426155523b25635ff99fd3c1ca8c44b41ead609943c0906a41f36c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0573_TX_001-juan-start
+    span:
+    - body
+    - 0
+    - 3342
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0573_TX_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 佛學
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0573_TX_001-mulu-2
+    span:
+    - body
+    - 0
+    - 0
+  label: 論佛教倫理講話
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0573_TX_002-juan-start
+    span:
+    - body
+    - 0
+    - 3009
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0573_TX_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 讀梁漱溟君唯識學與佛學
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0573_TX_003-juan-start
+    span:
+    - body
+    - 0
+    - 1057
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0573_TX_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 論佛學次第統編
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0573_TX_004-juan-start
+    span:
+    - body
+    - 0
+    - 4499
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0573_TX_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評大乘起信論考證
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0573_TX_005-juan-start
+    span:
+    - body
+    - 0
+    - 1804
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0573_TX_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評佛教哲學通論
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0573_TX_006-juan-start
+    span:
+    - body
+    - 0
+    - 1409
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0573_TX_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評佛學抉擇論
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0573_TX_007-juan-start
+    span:
+    - body
+    - 0
+    - 776
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0573_TX_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 議印度之佛教
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0573_TX_008-juan-start
+    span:
+    - body
+    - 0
+    - 6251
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0573_TX_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 再議印度之佛教
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0573_TX_008-mulu-2
+    span:
+    - body
+    - 18
+    - 18
+  label: 一
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0573_TX_008-mulu-3
+    span:
+    - body
+    - 862
+    - 862
+  label: 二
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0573_TX_008-mulu-4
+    span:
+    - body
+    - 1525
+    - 1525
+  label: 三
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0573_TX_008-mulu-5
+    span:
+    - body
+    - 4329
+    - 4329
+  label: 四
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0573_TX_008-mulu-6
+    span:
+    - body
+    - 5938
+    - 5938
+  label: 五
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0573_TX_009-juan-start
+    span:
+    - body
+    - 0
+    - 6161
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0573_TX_009-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 閱入中論記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0573_TX_009-mulu-2
+    span:
+    - body
+    - 18
+    - 18
+  label: 前言
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0573_TX_009-mulu-3
+    span:
+    - body
+    - 80
+    - 80
+  label: 一
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0573_TX_009-mulu-4
+    span:
+    - body
+    - 260
+    - 260
+  label: 二
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0573_TX_009-mulu-5
+    span:
+    - body
+    - 837
+    - 837
+  label: 三
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0573_TX_009-mulu-6
+    span:
+    - body
+    - 2062
+    - 2062
+  label: 四
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0573_TX_009-mulu-7
+    span:
+    - body
+    - 5838
+    - 5838
+  label: 五
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0573_TX_010-juan-start
+    span:
+    - body
+    - 0
+    - 1925
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0573_TX_010-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 關於支那內學院文件之摘疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0573_TX_011-juan-start
+    span:
+    - body
+    - 0
+    - 1994
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0573_TX_011-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 閱竟無居士近刊
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0573_TX_012-juan-start
+    span:
+    - body
+    - 0
+    - 356
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0573_TX_012-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 讀木村博士佛教研究之大方針書後
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0573_TX_013-juan-start
+    span:
+    - body
+    - 0
+    - 361
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0573_TX_013-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評寶明君中國佛教之現勢
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0573_TX_014-juan-start
+    span:
+    - body
+    - 0
+    - 385
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0573_TX_014-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 書釋大勇告全國佛教徒文後
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6v0573_TX_015-juan-start
+    span:
+    - body
+    - 0
+    - 360
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6v0573_TX_015-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 附從譯本裏研究古禪法及禪學古史攷之後
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6v0573_TX_016-juan-start
+    span:
+    - body
+    - 0
+    - 1872
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6v0573_TX_016-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 相宗新舊兩譯不同論書後
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0573_TX_017-juan-start
+    span:
+    - body
+    - 0
+    - 1793
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0573_TX_017-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評印順共不共研究
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6v0573_TX_018-juan-start
+    span:
+    - body
+    - 0
+    - 1582
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6v0573_TX_018-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 閱為性空者辨
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6v0573_TX_018-mulu-2
+    span:
+    - body
+    - 13
+    - 13
+  label: 性空宗有無缺點問題
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6v0573_TX_018-mulu-3
+    span:
+    - body
+    - 843
+    - 843
+  label: 從空到不空的問題
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6v0573_TX_019-juan-start
+    span:
+    - body
+    - 0
+    - 1585
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6v0573_TX_019-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九年海潮音之回顧
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6v0573_TX_020-juan-start
+    span:
+    - body
+    - 0
+    - 2904
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6v0573_TX_020-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 十五年來海潮音之總檢閱
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6v0573_TX_020-mulu-2
+    span:
+    - body
+    - 11
+    - 11
+  label: 一　海潮音的來歷
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6v0573_TX_020-mulu-3
+    span:
+    - body
+    - 145
+    - 145
+  label: 二　十五年來海潮音的大關節
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6v0573_TX_020-mulu-4
+    span:
+    - body
+    - 1580
+    - 1580
+  label: 三　十五年來海潮音的大波瀾
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6v0573_TX_020-mulu-5
+    span:
+    - body
+    - 2173
+    - 2173
+  label: 四　大檢閱之結論
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6v0573_TX_021-juan-start
+    span:
+    - body
+    - 0
+    - 792
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6v0573_TX_021-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 克蘭佩的中國佛教季刊
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6v0573_TX_022-juan-start
+    span:
+    - body
+    - 0
+    - 6722
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6v0573_TX_022-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 略評新唯識論
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6v0573_TX_023-juan-start
+    span:
+    - body
+    - 0
+    - 799
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6v0573_TX_023-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 閱唯識新論簡述
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6v0573_TX_024-juan-start
+    span:
+    - body
+    - 0
+    - 1151
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6v0573_TX_024-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 閱藏密或問
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6v0573_TX_025-juan-start
+    span:
+    - body
+    - 0
+    - 645
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6v0573_TX_025-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 閱餐石日記
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6v0573_TX_026-juan-start
+    span:
+    - body
+    - 0
+    - 3452
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6v0573_TX_026-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 閱陳攖寧孫女丹經註
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6v0573_TX_027-juan-start
+    span:
+    - body
+    - 0
+    - 897
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6v0573_TX_027-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 新唯識論語體文本再略評
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6v0573_TX_028-juan-start
+    span:
+    - body
+    - 0
+    - 19599
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6v0573_TX_028-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 世論
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6v0573_TX_028-mulu-2
+    span:
+    - body
+    - 0
+    - 0
+  label: 論嚴譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6v0573_TX_028-mulu-3
+    span:
+    - body
+    - 9
+    - 9
+  label: 前言
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6v0573_TX_028-mulu-4
+    span:
+    - body
+    - 224
+    - 224
+  label: 一　赫胥黎天演論
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6v0573_TX_028-mulu-5
+    span:
+    - body
+    - 15154
+    - 15154
+  label: 二　穆勒名學
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6v0573_TX_028-mulu-6
+    span:
+    - body
+    - 19092
+    - 19092
+  label: 三　孟德斯鳩法意
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6v0573_TX_029-juan-start
+    span:
+    - body
+    - 0
+    - 1305
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6v0573_TX_029-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 論北美瑜伽派
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6v0573_TX_030-juan-start
+    span:
+    - body
+    - 0
+    - 1604
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6v0573_TX_030-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 讀倫理學原理感言
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6v0573_TX_031-juan-start
+    span:
+    - body
+    - 0
+    - 1492
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6v0573_TX_031-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 論倭鏗赫克爾
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6v0573_TX_032-juan-start
+    span:
+    - body
+    - 0
+    - 2859
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6v0573_TX_032-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 論世界史綱
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6v0573_TX_033-juan-start
+    span:
+    - body
+    - 0
+    - 351
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6v0573_TX_033-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評中國學術史概論
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6v0573_TX_034-juan-start
+    span:
+    - body
+    - 0
+    - 2565
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6v0573_TX_034-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評沈譯克魯泡特金的人生善行學
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6v0573_TX_035-juan-start
+    span:
+    - body
+    - 0
+    - 209
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6v0573_TX_035-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評善之研究
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6v0573_TX_036-juan-start
+    span:
+    - body
+    - 0
+    - 5148
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6v0573_TX_036-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 論陳獨秀自殺論
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6v0573_TX_036-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 綱要
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6v0573_TX_036-mulu-3
+    span:
+    - body
+    - 61
+    - 61
+  label: 前言
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6v0573_TX_036-mulu-4
+    span:
+    - body
+    - 525
+    - 525
+  label: 一　自殺果足為破滅社會的危險思想嗎？
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6v0573_TX_036-mulu-5
+    span:
+    - body
+    - 937
+    - 937
+  label: 二　最近代思潮果足為自殺的救濟嗎？
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6v0573_TX_036-mulu-6
+    span:
+    - body
+    - 2830
+    - 2830
+  label: 三　我對於自殺的批評
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6v0573_TX_036-mulu-7
+    span:
+    - body
+    - 3956
+    - 3956
+  label: 四　我對於自殺的救濟
+  type: mulu
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6v0573_TX_037-juan-start
+    span:
+    - body
+    - 0
+    - 2918
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6v0573_TX_037-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 論胡適之中國哲學史大綱上卷
+  type: mulu
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6v0573_TX_037-mulu-2
+    span:
+    - body
+    - 16
+    - 16
+  label: 前言
+  type: mulu
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6v0573_TX_037-mulu-3
+    span:
+    - body
+    - 262
+    - 262
+  label: 一
+  type: mulu
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6v0573_TX_037-mulu-4
+    span:
+    - body
+    - 1869
+    - 1869
+  label: 二
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6v0573_TX_038-juan-start
+    span:
+    - body
+    - 0
+    - 2058
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6v0573_TX_038-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 論梁漱溟東西文化及其哲學
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6v0573_TX_039-juan-start
+    span:
+    - body
+    - 0
+    - 601
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6v0573_TX_039-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評郭沫若論文化
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6v0573_TX_040-juan-start
+    span:
+    - body
+    - 0
+    - 3454
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6v0573_TX_040-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評胡適的戴震哲學
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6v0573_TX_041-juan-start
+    span:
+    - body
+    - 0
+    - 2461
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6v0573_TX_041-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 什麼是物
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6v0573_TX_042-juan-start
+    span:
+    - body
+    - 0
+    - 1256
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6v0573_TX_042-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 李石岑的未來哲學
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6v0573_TX_043-juan-start
+    span:
+    - body
+    - 0
+    - 435
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6v0573_TX_043-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 老子述義
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6v0573_TX_044-juan-start
+    span:
+    - body
+    - 0
+    - 596
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6v0573_TX_044-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 中國哲學史評
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6v0573_TX_045-juan-start
+    span:
+    - body
+    - 0
+    - 1109
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6v0573_TX_045-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 貞元三書簡評上
+  type: mulu
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6v0573_TX_046-juan-start
+    span:
+    - body
+    - 0
+    - 3905
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6v0573_TX_046-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 論復性書院講錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 47
+    marker_id: KR6v0573_TX_047-juan-start
+    span:
+    - body
+    - 0
+    - 401
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 47
+    marker_id: KR6v0573_TX_047-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 閱大學貫釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6v0573_TX_048-juan-start
+    span:
+    - body
+    - 0
+    - 970
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6v0573_TX_048-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 唯生論讀後
+  type: mulu
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6v0573_TX_049-juan-start
+    span:
+    - body
+    - 0
+    - 527
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6v0573_TX_049-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 唯生論的方法論閱後
+  type: mulu
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6v0573_TX_050-juan-start
+    span:
+    - body
+    - 0
+    - 1287
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6v0573_TX_050-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 讀不同的邏輯與文化並論中國理學
+  type: mulu
+  level: 1
+- ref:
+    seq: 51
+    marker_id: KR6v0573_TX_051-juan-start
+    span:
+    - body
+    - 0
+    - 409
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 51
+    marker_id: KR6v0573_TX_051-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 閱世界大同之道
+  type: mulu
+  level: 1
+- ref:
+    seq: 52
+    marker_id: KR6v0573_TX_052-juan-start
+    span:
+    - body
+    - 0
+    - 2191
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 52
+    marker_id: KR6v0573_TX_052-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 人死何往的回答
+  type: mulu
+  level: 1
+- ref:
+    seq: 53
+    marker_id: KR6v0573_TX_053-juan-start
+    span:
+    - body
+    - 0
+    - 1986
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 53
+    marker_id: KR6v0573_TX_053-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 閱科學的人靈交通記
+  type: mulu
+  level: 1
+- ref:
+    seq: 54
+    marker_id: KR6v0573_TX_054-juan-start
+    span:
+    - body
+    - 0
+    - 1697
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 54
+    marker_id: KR6v0573_TX_054-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 閱回教改造雜誌第一期
+  type: mulu
+  level: 1
+- ref:
+    seq: 55
+    marker_id: KR6v0573_TX_055-juan-start
+    span:
+    - body
+    - 0
+    - 250
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 55
+    marker_id: KR6v0573_TX_055-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評唯民月刊
+  type: mulu
+  level: 1
+- ref:
+    seq: 56
+    marker_id: KR6v0573_TX_056-juan-start
+    span:
+    - body
+    - 0
+    - 322
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 56
+    marker_id: KR6v0573_TX_056-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 實際主義批評
+  type: mulu
+  level: 1
+- ref:
+    seq: 57
+    marker_id: KR6v0573_TX_057-juan-start
+    span:
+    - body
+    - 0
+    - 296
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 57
+    marker_id: KR6v0573_TX_057-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評道德學社叢書
+  type: mulu
+  level: 1
+- ref:
+    seq: 58
+    marker_id: KR6v0573_TX_058-juan-start
+    span:
+    - body
+    - 0
+    - 897
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 58
+    marker_id: KR6v0573_TX_058-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評實驗主義
+  type: mulu
+  level: 1
+- ref:
+    seq: 59
+    marker_id: KR6v0573_TX_059-juan-start
+    span:
+    - body
+    - 0
+    - 1622
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 59
+    marker_id: KR6v0573_TX_059-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評朱謙之君的虛無主義
+  type: mulu
+  level: 1
+- ref:
+    seq: 60
+    marker_id: KR6v0573_TX_060-juan-start
+    span:
+    - body
+    - 0
+    - 859
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 60
+    marker_id: KR6v0573_TX_060-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評改造要全部改造
+  type: mulu
+  level: 1
+- ref:
+    seq: 61
+    marker_id: KR6v0573_TX_061-juan-start
+    span:
+    - body
+    - 0
+    - 274
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 61
+    marker_id: KR6v0573_TX_061-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評精神不滅論
+  type: mulu
+  level: 1
+- ref:
+    seq: 62
+    marker_id: KR6v0573_TX_062-juan-start
+    span:
+    - body
+    - 0
+    - 277
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 62
+    marker_id: KR6v0573_TX_062-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評朱執信君覆林直勉李南溟二君書
+  type: mulu
+  level: 1
+- ref:
+    seq: 63
+    marker_id: KR6v0573_TX_063-juan-start
+    span:
+    - body
+    - 0
+    - 756
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 63
+    marker_id: KR6v0573_TX_063-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評宋明學說與佛學之真詮
+  type: mulu
+  level: 1
+- ref:
+    seq: 64
+    marker_id: KR6v0573_TX_064-juan-start
+    span:
+    - body
+    - 0
+    - 276
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 64
+    marker_id: KR6v0573_TX_064-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評徐慶譽君之心是腦的產物嗎
+  type: mulu
+  level: 1
+- ref:
+    seq: 65
+    marker_id: KR6v0573_TX_065-juan-start
+    span:
+    - body
+    - 0
+    - 268
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 65
+    marker_id: KR6v0573_TX_065-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評對於西洋文明態度的討論
+  type: mulu
+  level: 1
+- ref:
+    seq: 66
+    marker_id: KR6v0573_TX_066-juan-start
+    span:
+    - body
+    - 0
+    - 236
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 66
+    marker_id: KR6v0573_TX_066-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評無樂器之音樂
+  type: mulu
+  level: 1
+- ref:
+    seq: 67
+    marker_id: KR6v0573_TX_067-juan-start
+    span:
+    - body
+    - 0
+    - 326
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 67
+    marker_id: KR6v0573_TX_067-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評花草有靈
+  type: mulu
+  level: 1
+- ref:
+    seq: 68
+    marker_id: KR6v0573_TX_068-juan-start
+    span:
+    - body
+    - 0
+    - 536
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 68
+    marker_id: KR6v0573_TX_068-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評新有鬼論與新無鬼論
+  type: mulu
+  level: 1
+- ref:
+    seq: 69
+    marker_id: KR6v0573_TX_069-juan-start
+    span:
+    - body
+    - 0
+    - 587
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 69
+    marker_id: KR6v0573_TX_069-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評組織論中的全化論
+  type: mulu
+  level: 1
+- ref:
+    seq: 70
+    marker_id: KR6v0573_TX_070-juan-start
+    span:
+    - body
+    - 0
+    - 488
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 70
+    marker_id: KR6v0573_TX_070-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評社會學與三種知識
+  type: mulu
+  level: 1
+- ref:
+    seq: 71
+    marker_id: KR6v0573_TX_071-juan-start
+    span:
+    - body
+    - 0
+    - 458
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 71
+    marker_id: KR6v0573_TX_071-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評層化論與盤化論
+  type: mulu
+  level: 1
+- ref:
+    seq: 72
+    marker_id: KR6v0573_TX_072-juan-start
+    span:
+    - body
+    - 0
+    - 559
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 72
+    marker_id: KR6v0573_TX_072-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評近代科學之發展及其與哲學之關係
+  type: mulu
+  level: 1
+- ref:
+    seq: 73
+    marker_id: KR6v0573_TX_073-juan-start
+    span:
+    - body
+    - 0
+    - 818
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 73
+    marker_id: KR6v0573_TX_073-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 評同治新政考
+  type: mulu
+  level: 1
+- ref:
+    seq: 74
+    marker_id: KR6v0573_TX_074-juan-start
+    span:
+    - body
+    - 0
+    - 894
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 74
+    marker_id: KR6v0573_TX_074-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 偶閱理想與文化的隨感
+  type: mulu
+  level: 1
+- ref:
+    seq: 75
+    marker_id: KR6v0573_TX_075-juan-start
+    span:
+    - body
+    - 0
+    - 588
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 75
+    marker_id: KR6v0573_TX_075-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 書與仇張二君談話後
+  type: mulu
+  level: 1
+- ref:
+    seq: 76
+    marker_id: KR6v0573_TX_076-juan-start
+    span:
+    - body
+    - 0
+    - 762
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 76
+    marker_id: KR6v0573_TX_076-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 書復讎以上之後
+  type: mulu
+  level: 1
+hash: sha256:a1f110c6e01ca4e593698a665f3338a04b353607e425e9db98a510e49795e5ce

@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0573/tx/v1/juan/67
+seq: 67
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 評花草有靈萬物有生論原是佛法中所昌言的故衆生一名包括有情無情之類衆緣和續而生的無常諸行是皆可謂之衆生的有情無情既皆是衆生故情與無情間原無一定劃然之分界不過從比較上說有情與無情之區別耳此印度科學家發明花草有靈論者遂謂佛制不食有情肉而食蔬果今花草有靈則應同有情肉并蔬果而不可食殊不知不踐生草不摘生果本為佛制而自死之有情肉亦不禁食故充佛之慈心本祇許食生物之枯死者其生機勃勃者皆禁傷殘也故科學發明足為佛理之證無害於佛之真理然植物固有靈而近於有情者動物亦有蠢而近於無情者吾人當以一般人及本人之慈憫同情所能及止傷殘而勤愛護若充養慈心而感衆生同體則禪悅為食而傷殘可除矣在初心則佛許食三淨肉更何論植物故當由漸而進不應概齊見海刊九卷二期附注上四篇自東方雜志短評四則中分出
+  hash: sha256:15f81afd5e00ca093dfc1f4695898b18942d87f653997f0ef7aaf68d1923a1af
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0573_TX_067-juan-start, juan_n: '067'}
+  - {type: 其他, offset: 0, content: 評花草有靈, id: KR6v0573_TX_067-mulu-1, level: '2'}
+metadata:
+  title: 太虛大師全書．第十六編　書評
+  edition:
+    short: tx
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX25/TX25n0016.xml
+    old_id: TX25n0016
+hash: sha256:ad12d3b1cd0eb9563a6c2cf5becf9b3033ff183674354f6f2ec2fc11693e8548

@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR6v0573/bkk/v1/markers/62
+seq: 62
+markers:
+  front: []
+  body:
+  - {type: page-break, offset: 0, content: '', id: KR6v0573_TX_062-0397a, ed: TX, 'n': 0397a, source_xml_id: TX25.0016.0397a}
+  - {type: line-break, offset: 0, content: '', id: KR6v0573_TX_062-0397a01, ed: TX, 'n': 0397a01}
+  - {type: line-break, offset: 15, content: '', id: KR6v0573_TX_062-0397a02, ed: TX, 'n': 0397a02}
+  - {type: xml-element, offset: 15, content: '', id: pTX25p0397a0201, name: p, role: open, attrs: {'xml:id': pTX25p0397a0201, style: 'margin-left:0em;text-indent:2em'}}
+  - {type: punctuation, offset: 30, content: ，, id: KR6v0573_TX_062-bkkpn1}
+  - {type: punctuation, offset: 38, content: 。, id: KR6v0573_TX_062-bkkpn2}
+  - {type: punctuation, offset: 45, content: 「, id: KR6v0573_TX_062-bkkpn3}
+  - {type: line-break, offset: 47, content: '', id: KR6v0573_TX_062-0397a03, ed: TX, 'n': 0397a03}
+  - {type: punctuation, offset: 53, content: ，, id: KR6v0573_TX_062-bkkpn4}
+  - {type: punctuation, offset: 57, content: ，, id: KR6v0573_TX_062-bkkpn5}
+  - {type: punctuation, offset: 65, content: ？, id: KR6v0573_TX_062-bkkpn6}
+  - {type: punctuation, offset: 78, content: ，, id: KR6v0573_TX_062-bkkpn7}
+  - {type: line-break, offset: 80, content: '', id: KR6v0573_TX_062-0397a04, ed: TX, 'n': 0397a04}
+  - {type: punctuation, offset: 86, content: 」, id: KR6v0573_TX_062-bkkpn8}
+  - {type: punctuation, offset: 86, content: 。, id: KR6v0573_TX_062-bkkpn9}
+  - {type: punctuation, offset: 95, content: 。, id: KR6v0573_TX_062-bkkpn10}
+  - {type: punctuation, offset: 105, content: ，, id: KR6v0573_TX_062-bkkpn11}
+  - {type: line-break, offset: 113, content: '', id: KR6v0573_TX_062-0397a05, ed: TX, 'n': 0397a05}
+  - {type: punctuation, offset: 113, content: 。, id: KR6v0573_TX_062-bkkpn12}
+  - {type: punctuation, offset: 126, content: ，, id: KR6v0573_TX_062-bkkpn13}
+  - {type: punctuation, offset: 136, content: ，, id: KR6v0573_TX_062-bkkpn14}
+  - {type: punctuation, offset: 144, content: 。, id: KR6v0573_TX_062-bkkpn15}
+  - {type: line-break, offset: 146, content: '', id: KR6v0573_TX_062-0397a06, ed: TX, 'n': 0397a06}
+  - {type: punctuation, offset: 166, content: ，, id: KR6v0573_TX_062-bkkpn16}
+  - {type: punctuation, offset: 174, content: ，, id: KR6v0573_TX_062-bkkpn17}
+  - {type: line-break, offset: 181, content: '', id: KR6v0573_TX_062-0397a07, ed: TX, 'n': 0397a07}
+  - {type: punctuation, offset: 191, content: 。, id: KR6v0573_TX_062-bkkpn18}
+  - {type: punctuation, offset: 197, content: ，, id: KR6v0573_TX_062-bkkpn19}
+  - {type: punctuation, offset: 202, content: 。, id: KR6v0573_TX_062-bkkpn20}
+  - {type: punctuation, offset: 206, content: 、, id: KR6v0573_TX_062-bkkpn21}
+  - {type: line-break, offset: 214, content: '', id: KR6v0573_TX_062-0397a08, ed: TX, 'n': 0397a08}
+  - {type: punctuation, offset: 217, content: ，, id: KR6v0573_TX_062-bkkpn22}
+  - {type: punctuation, offset: 227, content: ，, id: KR6v0573_TX_062-bkkpn23}
+  - {type: punctuation, offset: 238, content: 、, id: KR6v0573_TX_062-bkkpn24}
+  - {type: punctuation, offset: 245, content: 。, id: KR6v0573_TX_062-bkkpn25}
+  - {type: line-break, offset: 247, content: '', id: KR6v0573_TX_062-0397a09, ed: TX, 'n': 0397a09}
+  - {type: punctuation, offset: 258, content: ，, id: KR6v0573_TX_062-bkkpn26}
+  - {type: punctuation, offset: 270, content: ？, id: KR6v0573_TX_062-bkkpn27}
+  - {type: xml-element, offset: 270, content: '', id: pTX25p0397a0201_end, name: p, role: close, attrs: {'xml:id': pTX25p0397a0201, style: 'margin-left:0em;text-indent:2em'}}
+  - {type: xml-element, offset: 270, content: '', id: KR6v0573_TX_062-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': other}}
+  - {type: punctuation, offset: 270, content: （, id: KR6v0573_TX_062-bkkpn28}
+  - {type: punctuation, offset: 277, content: ）, id: KR6v0573_TX_062-bkkpn29}
+  - {type: xml-element, offset: 277, content: '', id: KR6v0573_TX_062-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': other}}
+  back: []
+hash: sha256:da4247d573891a6b181def66fa5353d60e82a6b35ed371a0fd91fc4826f19b8d

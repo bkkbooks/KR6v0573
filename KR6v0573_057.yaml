@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0573/tx/v1/juan/57
+seq: 57
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 評道德學社叢書喧喧然耳道德學社同善社之名久矣同善社唯以延年卻病誘人以傳其守竅祇是守鼻梁尖磕幾百個頭別無他得靜坐之術駕言教外別傳不立文字之禪宗真傳未嘗著書立說故除卻個中人亦鮮有知其內容者間印送書籍亦道家舊書若太乙金華宗旨等類而已至去年劉君笠青始作善言散布之道德學社則異是雖曰主張萬教歸一而實欲利用儒家以為旗幟將文字號召群衆編印書籍頗多頃學人欽圓自京寄彼社上帝大中外王芻談一知録道德小引一心論等書前來豫略一翻閲要皆鬼道惑人之說東扯西拉牛頭不對馬尾無以名之名之曰一塌糊塗爛書堆耳其伎倆盡同乩壇上之神話鬼言他日亦終可於乩壇中作一個鬼戲子而已乩壇即鬼戲臺考其內容略近同善社而猶不逮其專致也見海刊一卷一期
+  hash: sha256:fd9d60301854155b2f1cb198f766b093e8b4b865f21fb858f2c4edbca6d31ccd
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0573_TX_057-juan-start, juan_n: '057'}
+  - {type: 其他, offset: 0, content: 評道德學社叢書, id: KR6v0573_TX_057-mulu-1, level: '2'}
+metadata:
+  title: 太虛大師全書．第十六編　書評
+  edition:
+    short: tx
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX25/TX25n0016.xml
+    old_id: TX25n0016
+hash: sha256:5e31fcdd58a86abf07cc0024219b6d83ffd1d9015113f58d2d8833a487b5f55b

@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0573/tx/v1/juan/64
+seq: 64
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 評徐慶譽君之心是腦的産物嗎徐君此論是很有心理學上哲學之價值的但未能窮原竟委輕輕將偏於唯心一邊的罪名加之佛法亦有誤會依進化的現實乃現實的進化言現實之本來真相是非心非物的但在無機物則但有物體的發現在生物的植物漸有生理心理的發現在人類更有意志理智的意識發現而有心力支配的徵驗然人類不是進化的最高階級由人之心的努力而進化為超人類其過程上實非物體皆可由心識變現之一段於是有唯心識論由超人類達於超超超人的究竟完全地位則依然是非物非心的實現本來面目不過已沒有障礙擾害的因子罷了在人類的地位上是心物靈肉形神相為影響關係的這也是佛法所許的徐君勿執一概齊為幸見海刊九卷二期
+  hash: sha256:cd40d077672f51e98fc827c178f4babee315a3abd7e57e84d9c02b2ac437a690
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0573_TX_064-juan-start, juan_n: '064'}
+  - {type: 其他, offset: 0, content: 評徐慶譽君之心是腦的產物嗎, id: KR6v0573_TX_064-mulu-1, level: '2'}
+metadata:
+  title: 太虛大師全書．第十六編　書評
+  edition:
+    short: tx
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX25/TX25n0016.xml
+    old_id: TX25n0016
+hash: sha256:ed020563c0fbdbce0769dab7ea15fc485d6a36603be0c46e0c7f5aaf9fbde45b

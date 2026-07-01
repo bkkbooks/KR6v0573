@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0573/tx/v1/juan/15
+seq: 15
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 附從譯本裏研究古禪法及禪學古史考之後胡適之君為要作中古的哲學史遂汛涉到佛書但是佛學的書籍實在太多系統實在太大且有許多的理論又極精細以多忙且先存了成見的胡君雖已為此擔擱了將近十年但又那裏能夠弄清楚全個的佛學思想呢然不弄清楚則中古的中國哲學史又不能做成這個什麼樣好喲究竟胡君是最聰明不過的人於是遂急中生巧的有了一種方便法就是將不容易研究得了解得有頭緒的對法之類向西洋哲學史上借用一個煩瑣哲學的名詞來一腳踢開加以類於論理哲學的因明和心理學的心心所等抹煞為既有了現代科學已盡可棄置不管且以佛法的精髓本在禪學由此乃托於幾個瑜伽禪那等名詞向佛書中考之更將佛書中所談禪法與禪師語録中沒巴鼻言句取些來點綴一下中國哲學的佛學一關豈不便可偷過了嗎從譯本裏研究古禪法啦禪學古史考啦乃陸陸續續出現哼讓你聰明也須知天下人未必盡聾盲見海刊十一卷四期
+  hash: sha256:3f5f952355040ec8df2296187629bac890bbfb996e8e050feb21d31cc9c1b476
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0573_TX_015-juan-start, juan_n: '015'}
+  - {type: 其他, offset: 0, content: 附從譯本裏研究古禪法及禪學古史攷之後, id: KR6v0573_TX_015-mulu-1, level: '2'}
+metadata:
+  title: 太虛大師全書．第十六編　書評
+  edition:
+    short: tx
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX25/TX25n0016.xml
+    old_id: TX25n0016
+hash: sha256:ec5241f8555014ce3c7acf0b7273b6c52b4ec88fc7768a5e6becbde092bde45e

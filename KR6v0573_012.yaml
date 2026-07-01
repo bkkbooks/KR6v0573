@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0573/tx/v1/juan/12
+seq: 12
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 讀木村博士佛教研究之大方針書後日本佛教研究之現狀以吾人觀之已臻隆盛之域此書歉然不為滿足而向上更求精進吾人對之當如何愧奮乎研究預備之資料佛典漢文宗教學西藏語宗教史日本語西洋哲學一文語散克利語二學說基督教神學巴利語印度宗教哲學英德法語西洋心理學此諸資料洵為必要之預備且亦為實施佛之教化於此世界之方便緣今佛學院雖已知注意乎此而實力上猶未易及之也佛教研究區劃為歷史教理實際三部殊為卓見舊時佛教只為教理之研究近來雖然兼重歷史而實際之研究則尚無談及之者更進之以全體研究之二方面尤為圓滿無缺傾倒無似然鄙意佛法由證而教由教信解修行乃發智證實獲得佛菩薩之真精神以為隨緣應世之利他事業社會事業故鄙意於實際部門可再為一修己之實踐二利他之施設庶徵超人入佛之真效不惟以歷史教理之學解為自他之利而且有宗教之益焉質之博士以為何如見海刊五卷八期
+  hash: sha256:047e53f22bf52cdc0eefdf368fd794041851ee9ec7ce5491ae56caa721a6c73d
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0573_TX_012-juan-start, juan_n: '012'}
+  - {type: 其他, offset: 0, content: 讀木村博士佛教研究之大方針書後, id: KR6v0573_TX_012-mulu-1, level: '2'}
+metadata:
+  title: 太虛大師全書．第十六編　書評
+  edition:
+    short: tx
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX25/TX25n0016.xml
+    old_id: TX25n0016
+hash: sha256:6e8e721983cf46bde626d6c772988e5ca6a67ab29c9a4d6e423b485d0830dcc2

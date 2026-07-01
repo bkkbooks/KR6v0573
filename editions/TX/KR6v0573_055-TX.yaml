@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0573/tx/v1/juan/55
+seq: 55
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 評唯民月刊民國五年冬陳君誦洛有浙江月刊之作疊函索予文字時予猶閉關普陀無以應其請為撰釋中華民國一篇聊為塞責內有真正的宇宙觀唯識論也真正之國家觀唯民論也之語篇中頗說明國家唯民之意義且自詫唯民一詞實為創用近偶於坊間見有唯民月刊發行忽觸憶前事微動好巧之心購歸一閱始知為義譯西語德莫克拉西之名然德莫克拉西頗難得善名以為翻譯所譯平民全民眾民庶民民本民主民治等等則唯民二字似較妥洽果採用唯民二字為德莫克拉西譯名者則予前此說唯民之義或亦有可為德莫克拉西之定義及涵義者但予之唯民論則實宗五蘊唯識論而立者也見海刊一卷一期
+  hash: sha256:4fd264a0ac703dd74a5f4bfa1beaa28bc1bf11f4f2eb411a2c983363b425f0b6
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0573_TX_055-juan-start, juan_n: '055'}
+  - {type: 其他, offset: 0, content: 評唯民月刊, id: KR6v0573_TX_055-mulu-1, level: '2'}
+metadata:
+  title: 太虛大師全書．第十六編　書評
+  edition:
+    short: tx
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX25/TX25n0016.xml
+    old_id: TX25n0016
+hash: sha256:8ee870667c4b5816b3188cb64c2dd186eb5f9fde0fbb00ee877406ce3945ac95

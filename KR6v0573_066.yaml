@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0573/tx/v1/juan/66
+seq: 66
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 評無樂器之音樂此種播音器在空氣中所現之微妙音樂亦可為佛理證明經說佛之圓音無有邊際目犍連嘗以神足飛行至若干世界之外猶聞佛音平等無減可知凡物皆動動皆有音一音衆音皆展轉無盡唯佛之聞覺無不圓聞是故佛音皆是圓音各人各為異熟耳根識所限祇在大小高低遠近之一定範圍內能聞音出範圍外以不能聞遂謂其音已消滅今得播音器助耳根識乃可驗知向者不能聞之處有無量音以人身影響調諧合律即成微妙音樂然此藉機械之所聞僅為天耳通所能聞之初相若能依佛法精進得天耳通所聞當更玄妙有志之士何不勤修證驗之見海刊九卷二期
+  hash: sha256:b11b5f69d30fe668fecad32dfa73dc94896b1d129d88ea06d72c50811c7c03f1
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0573_TX_066-juan-start, juan_n: '066'}
+  - {type: 其他, offset: 0, content: 評無樂器之音樂, id: KR6v0573_TX_066-mulu-1, level: '2'}
+metadata:
+  title: 太虛大師全書．第十六編　書評
+  edition:
+    short: tx
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX25/TX25n0016.xml
+    old_id: TX25n0016
+hash: sha256:66ef2875f33006a864e25630f07bcf2b800523416f7792df329c272dd71d3453

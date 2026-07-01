@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0573/tx/v1/juan/62
+seq: 62
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 評朱執信君覆林直勉李南溟二君書李君林君的通信及胡漢民君的覆信卻無甚可論的地方唯朱君覆信中有至於無明明盡之境宇宙不存人道正義復在何處所以人道正義不能與佛教並存亦不能與佛教對立下又借算學以為譬喻若用離一切相以說真如朱君所言亦為近是然真如離一切相而又即一切法宇宙人道正義佛教等等無不當體全唯真如即在宇宙人道正義佛教不取宇宙人道正義佛教之相則宇宙等便是真如非滅卻宇宙人道正義佛教始謂之真如也至言佛教佛學則更不然也佛教佛學通出世世間真諦俗諦而言人乘正法即為人道正義此正佛教五乘教之人乘教五乘學之人乘學雖不是可與佛教並存對立之法然曷嘗非佛教佛學中之法哉見海刊一卷二期
+  hash: sha256:1084b9ce73e119200ccb78a99b7dbab0623e36ccc41f87d617f877902434edb1
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0573_TX_062-juan-start, juan_n: '062'}
+  - {type: 其他, offset: 0, content: 評朱執信君覆林直勉李南溟二君書, id: KR6v0573_TX_062-mulu-1, level: '2'}
+metadata:
+  title: 太虛大師全書．第十六編　書評
+  edition:
+    short: tx
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX25/TX25n0016.xml
+    old_id: TX25n0016
+hash: sha256:f6329185bf282120d63791457618ccc0924ce8d2f55280da56bae4affe946593

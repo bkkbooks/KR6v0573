@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0573/tx/v1/juan/33
+seq: 33
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 評中國學術史概論商務印書館近出之中國學術史概論係日本渡邊秀方原著劉侃元譯其瞭解中國學術的地方真比胡適強多了胡適的中國哲學史僅編成上古的中古及近古的還未編出胡適是根據美國實驗主義一流思想的未免將中國學術弄得削足就履得渡邊秀方的此著胡適的大可以不編了縱要編也須將上冊毀過重編乃可但渡邊秀方此著乃有極可奇怪的乃於生在號稱佛學研究極發達的日本竟對佛學完全不了解僅僅用宋儒以佛學但是絕欲寂滅的眼光看宋儒以佛老並稱渡邊乃弄成以佛耶並稱將耶穌教那些污穢東西看同一樣從此可知渡邊中了宋儒的毒而日本人但以佛學依附科學及耶穌教為榮的研究真正的佛學實已埋沒無光了故我們今日要將佛學的真面目拿出來必須將耶穌的宗教一類東西與後來偽流的佛徒情狀盡量掃除務使有眼睛的皆能看見佛徒真相并剝去了世間學者戴的著色眼鏡乃可評量見海刊九卷一期
+  hash: sha256:6a75e8fc85adc93e81ddd17647a6432e3f7033e4b5bce6e196c9ab7eba2e5574
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0573_TX_033-juan-start, juan_n: '033'}
+  - {type: 其他, offset: 0, content: 評中國學術史概論, id: KR6v0573_TX_033-mulu-1, level: '2'}
+metadata:
+  title: 太虛大師全書．第十六編　書評
+  edition:
+    short: tx
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX25/TX25n0016.xml
+    old_id: TX25n0016
+hash: sha256:5e756ce532fc8da6a894153a37783efee938e6c74901bcc62fbe0e52833e5e17

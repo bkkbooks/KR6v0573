@@ -9,15 +9,11 @@ markers:
   - {type: xml-element, offset: 5, content: '', id: pTX25p0404a0201, name: p, role: open, attrs: {'xml:id': pTX25p0404a0201, style: 'margin-left:0em;text-indent:2em'}}
   - {type: punctuation, offset: 10, content: ，, id: KR6v0573_TX_067-bkkpn1}
   - {type: punctuation, offset: 19, content: ，, id: KR6v0573_TX_067-bkkpn2}
-  - {type: substitution, offset: 20, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 24, content: ，, id: KR6v0573_TX_067-bkkpn3}
   - {type: punctuation, offset: 32, content: ；, id: KR6v0573_TX_067-bkkpn4}
-  - {type: substitution, offset: 32, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: line-break, offset: 36, content: '', id: KR6v0573_TX_067-0404a03, ed: TX, 'n': 0404a03}
   - {type: punctuation, offset: 43, content: ，, id: KR6v0573_TX_067-bkkpn5}
-  - {type: substitution, offset: 48, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 55, content: 。, id: KR6v0573_TX_067-bkkpn6}
-  - {type: substitution, offset: 58, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 60, content: ，, id: KR6v0573_TX_067-bkkpn7}
   - {type: punctuation, offset: 66, content: ，, id: KR6v0573_TX_067-bkkpn8}
   - {type: line-break, offset: 69, content: '', id: KR6v0573_TX_067-0404a04, ed: TX, 'n': 0404a04}
@@ -47,7 +43,6 @@ markers:
   - {type: line-break, offset: 235, content: '', id: KR6v0573_TX_067-0404a09, ed: TX, 'n': 0404a09}
   - {type: punctuation, offset: 248, content: ，, id: KR6v0573_TX_067-bkkpn28}
   - {type: punctuation, offset: 255, content: 。, id: KR6v0573_TX_067-bkkpn29}
-  - {type: substitution, offset: 262, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 266, content: ，, id: KR6v0573_TX_067-bkkpn30}
   - {type: line-break, offset: 269, content: '', id: KR6v0573_TX_067-0404a10, ed: TX, 'n': 0404a10}
   - {type: punctuation, offset: 271, content: ，, id: KR6v0573_TX_067-bkkpn31}
@@ -64,12 +59,10 @@ markers:
   - {type: xml-element, offset: 309, content: '', id: KR6v0573_TX_067-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': other}}
   - {type: xml-element, offset: 309, content: '', id: pTX25p0404a1109, name: p, role: open, attrs: {'xml:id': pTX25p0404a1109, style: 'margin-left:6em;text-indent:-4em', 'cb:place': inline}}
   - {type: punctuation, offset: 309, content: （, id: KR6v0573_TX_067-bkkpn39}
-  - {type: substitution, offset: 310, original: 註, replacement: 注, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0597}}
   - {type: punctuation, offset: 311, content: ）, id: KR6v0573_TX_067-bkkpn40}
   - {type: punctuation, offset: 315, content: 「, id: KR6v0573_TX_067-bkkpn41}
-  - {type: substitution, offset: 318, original: 誌, replacement: 志, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0294}}
   - {type: punctuation, offset: 323, content: 」, id: KR6v0573_TX_067-bkkpn42}
   - {type: punctuation, offset: 326, content: 。, id: KR6v0573_TX_067-bkkpn43}
   - {type: xml-element, offset: 326, content: '', id: pTX25p0404a1109_end, name: p, role: close, attrs: {'xml:id': pTX25p0404a1109, style: 'margin-left:6em;text-indent:-4em', 'cb:place': inline}}
   back: []
-hash: sha256:92804633b5a413e88bb33b1aceda3b4d0d704eb5a7a65d2b2844fe34301853c8
+hash: sha256:73d21eaa469a1c57a6d8fed2f91550a2149302a7fd3c975624d8aa1f824e348f

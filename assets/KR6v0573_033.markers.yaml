@@ -21,6 +21,7 @@ markers:
   - {type: line-break, offset: 108, content: '', id: KR6v0573_TX_033-0265a05, ed: TX, 'n': 0265a05}
   - {type: punctuation, offset: 114, content: ，, id: KR6v0573_TX_033-bkkpn10}
   - {type: punctuation, offset: 123, content: ，, id: KR6v0573_TX_033-bkkpn11}
+  - {type: substitution, offset: 130, original: 冊, replacement: 册, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16267}}
   - {type: punctuation, offset: 137, content: 。, id: KR6v0573_TX_033-bkkpn12}
   - {type: xml-element, offset: 137, content: '', id: pTX25p0265a0201_end, name: p, role: close, attrs: {'xml:id': pTX25p0265a0201, style: 'margin-left:0em;text-indent:2em'}}
   - {type: line-break, offset: 137, content: '', id: KR6v0573_TX_033-0265a06, ed: TX, 'n': 0265a06}
@@ -29,6 +30,7 @@ markers:
   - {type: punctuation, offset: 167, content: ，, id: KR6v0573_TX_033-bkkpn14}
   - {type: line-break, offset: 170, content: '', id: KR6v0573_TX_033-0265a07, ed: TX, 'n': 0265a07}
   - {type: punctuation, offset: 176, content: ，, id: KR6v0573_TX_033-bkkpn15}
+  - {type: substitution, offset: 186, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20837}}
   - {type: punctuation, offset: 194, content: 。, id: KR6v0573_TX_033-bkkpn16}
   - {type: punctuation, offset: 198, content: 、, id: KR6v0573_TX_033-bkkpn17}
   - {type: punctuation, offset: 201, content: ，, id: KR6v0573_TX_033-bkkpn18}
@@ -57,4 +59,4 @@ markers:
   - {type: punctuation, offset: 351, content: ）, id: KR6v0573_TX_033-bkkpn33}
   - {type: xml-element, offset: 351, content: '', id: KR6v0573_TX_033-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': other}}
   back: []
-hash: sha256:45b9f2cb3d8046ccaf396394cfb588d76087969ffdf9354349e80093c679901e
+hash: sha256:fd2351cf9445e7dfd82dcf0d087df16e7ca5cfb830586587abfbef8ec94c9d1a
